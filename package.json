@@ -1,0 +1,29 @@
+{
+  "name": "projectautomation",
+  "version": "1.0.0",
+  "description": "Automating redundant tasks using AI",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Farshaid/ProjectAutomation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Farshaid/ProjectAutomation/issues"
+  },
+  "homepage": "https://github.com/Farshaid/ProjectAutomation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
